@@ -295,6 +295,13 @@ html, body { background: #050505; }
     padding-inline-start: 4px;
   }
 }
+@media (min-width: 1440px) {
+  .signature-centered-menu .v6-header .nav .menu[data-v-dd595e0e] {
+    justify-content: center;
+    padding-inline: var(--header-control-gap);
+  }
+}
+
 .desktop-only-notice { display: none; }
 
 @media (width < 1280px) {
